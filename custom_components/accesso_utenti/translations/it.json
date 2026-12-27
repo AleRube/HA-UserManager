@@ -1,0 +1,4 @@
+{"config": {"step": {
+ "user": {"title": "Accesso Utenti", "description": "Scegli gli utenti da gestire. Proprietario e amministratori non compaiono.", "data": {"users": "Utenti"}},
+ "reconfigure": {"title": "Accesso Utenti", "description": "Scegli gli utenti da gestire. Chi togli resta nello stato attuale.", "data": {"users": "Utenti"}}},
+ "abort": {"no_users": "Nessun utente non amministratore. Creane prima uno.", "reconfigure_successful": "Aggiornato.", "single_instance_allowed": "Già configurata."}}}

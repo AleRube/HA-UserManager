@@ -1,0 +1,4 @@
+{"config": {"step": {
+ "user": {"title": "Accesso Utenti", "description": "Choose the users to control. The owner and administrators are not listed.", "data": {"users": "Users"}},
+ "reconfigure": {"title": "Accesso Utenti", "description": "Choose the users to control. Users you remove keep their current state.", "data": {"users": "Users"}}},
+ "abort": {"no_users": "No non-administrator user found. Create one first.", "reconfigure_successful": "Updated.", "single_instance_allowed": "Already configured."}}}
