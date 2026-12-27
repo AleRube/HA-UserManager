@@ -1,5 +1,7 @@
 # Accesso Utenti
 
+<img src="custom_components/accesso_utenti/brand/icon.png" alt="Icona di Accesso Utenti" width="128">
+
 Integrazione per Home Assistant che crea un interruttore per ogni utente scelto, per abilitare o bloccare il suo accesso anche da un'automazione.
 
 - **Acceso**: l'utente può entrare in Home Assistant e nell'app.
